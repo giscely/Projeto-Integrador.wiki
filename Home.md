@@ -1,3 +1,3 @@
-* [Planejamento Inicial](planejamento inicial)
+* [Planejamento Inicial](planejamento)
 * [Documentação do Projeto](documentação)
 * [Imagens](imagens)
