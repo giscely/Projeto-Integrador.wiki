@@ -1,5 +1,3 @@
-# Projeto-Integrador
-Projeto final do 4º ano
 
 # Planejamento Inicial do Projeto Integrador
 
