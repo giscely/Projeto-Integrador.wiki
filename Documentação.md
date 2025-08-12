@@ -66,3 +66,26 @@ Cinéfilos de todas as idades, especialmente jovens e adultos que consomem filme
 - **Criar Lista**: O usuário pode criar listas personalizadas de filmes com temas específicos.
 - **Editar Lista**: O usuário pode modificar listas já criadas (adicionar/remover filmes, alterar título).
 - **Excluir Lista**: O usuário pode remover listas que criou.
+
+## Requisitos Não Funcionais
+
+### 1. Desempenho
+- O sistema deve ter um tempo de resposta inferior a 3 segundos para carregamento de páginas e busca de filmes, assegurando que os usuários não aguardem longamente.
+- O carregamento de imagens de capas de filmes deve ser otimizado para uma experiência fluida.
+
+### 2. Usabilidade
+- O sistema deve ter uma interface amigável e intuitiva, facilitando o uso por administradores e usuários, mesmo para aqueles com pouca familiaridade com tecnologia.
+- A navegação deve seguir padrões modernos de design e ser acessível para cinéfilos de todas as idades.
+
+### 3. Segurança
+- O sistema deve garantir que apenas administradores autenticados possam realizar operações de cadastro e edição de filmes e dados sensíveis.
+- Os dados pessoais dos usuários devem ser armazenados de forma segura, com criptografia onde necessário.
+- Implementação de proteção contra spam, contas falsas e conteúdo malicioso.
+
+### 4. Escalabilidade
+- O sistema deve ser capaz de suportar um aumento no número de usuários e dados sem comprometer o desempenho, permitindo a inclusão de novos usuários.
+- A arquitetura deve suportar crescimento na base de filmes e críticas sem degradação da performance.
+
+### 5. Compatibilidade
+- O sistema deve ser acessível em diferentes dispositivos e navegadores, garantindo que funcione corretamente em desktops, tablets e smartphones.
+- Interface totalmente responsiva que se adapta a diferentes tamanhos de tela.
