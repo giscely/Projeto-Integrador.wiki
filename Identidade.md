@@ -29,9 +29,7 @@ Um conceito minimalista, com alto contraste e elementos arredondados, com a util
 
 ## 2. Valores do Sistema
 
-Os principais valores do site são a **sofisticação**, voltada para um design elegante que valoriza a **arte cinematográfica** e **interação social e de comunidade**, criando um espaço para discussões respeitosas entre cinéfilos.  
-
-Além disso, valoriza questões como **credibilidade** e **acessibilidade**, aderindo a uma interface **intuitiva e inclusiva**, bem como a **eficiência**, garantindo uma navegação rápida e eficaz.
+Os principais valores do site são a **sofisticação**, que está ligada a utilização de um design elegante que valoriza a arte cinematográfica, a **interação social e de comunidade**, por meio da criação de um espaço para discussões respeitosas entre cinéfilos. Além disso, o site valoriza questões como **credibilidade** e **acessibilidade**, aderindo a uma interface **intuitiva e inclusiva**, bem como a **eficiência**, garantindo uma navegação rápida e eficaz.
 
 ---
 
