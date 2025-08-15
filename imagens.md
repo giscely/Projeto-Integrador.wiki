@@ -6,5 +6,4 @@
 ![page](https://github.com/giscely/Projeto-Integrador/blob/main/assets/gere%20uma%20imagem%20de%20uma%20tela%20inicial%20do%20site%20de%20cr%C3%ADticas%20de%20filme..jpg)
 
 # Protótipo
-![prototipo](<img width="1920" height="1080" alt="prototipo_bf" src="https://github.com/user-attachments/assets/33f2bceb-4d7f-4463-9e00-963f7a2a92a2" />
-)
+![prototipo](https://github.com/giscely/Projeto-Integrador/blob/main/assets/prototipo_bf.png)
