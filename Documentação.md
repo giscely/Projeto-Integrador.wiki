@@ -1,7 +1,9 @@
 # Projeto-Integrador
 Projeto final do 4º ano
+> Componentes: Eduardo Lucas, Evelyn Giscely, Marcella Pereira, Poliana Santos e Ylanne Késsia
+
 # CriticaCine - Plataforma de Críticas de Filmes
-**Projeto final do 4º ano**
+
 
 ## Descrição do Projeto
 O CriticaCine é uma plataforma digital dedicada a cinéfilos que permite avaliar filmes, escrever críticas detalhadas, atribuir notas, comentar sobre produções, criar listas personalizadas e descobrir novos filmes através de recomendações baseadas nas opiniões da comunidade, oferecendo um ambiente interativo e visual para discussão e análise cinematográfica.
