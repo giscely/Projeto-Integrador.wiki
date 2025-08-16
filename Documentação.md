@@ -1,6 +1,6 @@
 # Projeto-Integrador
 Projeto final do 4º ano
-> **Componentes:** Eduardo Lucas, Evelyn Giscely, Marcella Pereira, Poliana Santos e Ylanne Késsia
+**Componentes:**> Eduardo Lucas, Evelyn Giscely, Marcella Pereira, Poliana Santos e Ylanne Késsia
 
 # CriticaCine - Plataforma de Críticas de Filmes
 
