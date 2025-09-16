@@ -1,5 +1,5 @@
 * [Planejamento Inicial](planejamento)
 * [Documentação do Projeto](documentação)
-* [Estrutura e Rotas Iniciais] (estrutura)
+* [Estrutura e Rotas Iniciais](estrutura)
 * [Identidade Visual e Valores do Sistema](identidade)
 * [Imagens](imagens)
