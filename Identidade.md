@@ -1,44 +1,50 @@
-# Identidade Visual e Valores do Sistema
+# Identidade Visual e Valores do Sistema - XP ENEM
 
----
+## Identidade Visual
 
-## 1. Identidade Visual
-
-### Cores
-
+### Cores  
 - **Principais:**  
-  O vermelho que simboliza paixão pelo cinema e o preto que remete a salas escuras, além do dourado que representa qualidade.  
+  - Amarelo `#FFD700`: energia e otimismo para o aprendizado  
+  - Azul `#1E88E5`: confiança e seriedade acadêmica  
+  - Verde `#43A047`: progresso e conquistas  
+
 - **Secundárias:**  
-  Cinza e branco para contraste.
+  - Vermelho `#E53935`: urgência motivacional  
+  - Branco `#FFFFFF`: contraste  
+  - Cinza Claro `#F8F9FA`: legibilidade e fundos neutros  
+
+### Tipografia  
+- **Nunito Sans** para títulos (moderna e amigável ao público jovem)  
+- **Inter** para textos longos e questões (excelente legibilidade em diferentes telas)  
+- **Sistema de hierarquia** clara para diferenciar questões, alternativas e feedback  
+
+### Estilo Visual  
+- Conceito energético e gamificado  
+- Elementos arredondados (12px)  
+- Alto contraste e micro-animações suaves  
+- **Cards coloridos por matéria**  
+- **Barras de progresso animadas** para acompanhamento  
+- **Badges e conquistas** para gamificação  
+- **Ícones ilustrativos** (livro, calculadora, globo, átomo) para identificar áreas de conhecimento  
 
 ---
 
-### Tipografia
+## Valores do Sistema  
 
-- **Montserrat** para títulos, já que é moderna e limpa.  
-- **Open Sans** para textos, pois é legível e neutra.  
-- **Playfair Display** para dar destaque, sendo elegante e inspirada no cinema clássico.  
+Os principais valores da plataforma **XP ENEM** são:  
+- **Motivação:** elementos gamificados e cores vibrantes para manter o engajamento estudantil  
+- **Eficiência educacional:** feedback imediato e relatórios detalhados de performance  
+- **Acessibilidade:** design *mobile-first* otimizado para smartphones  
+- **Modernidade:** tecnologias e interfaces que dialogam com o público jovem  
+- **Confiabilidade:** questões reais do ENEM e dados precisos de desempenho  
 
----
+### Comunicação Visual dos Valores  
 
-### Estilo Visual
-
-Um conceito minimalista, com alto contraste e elementos arredondados, com a utilização padrão de **cards para os filmes**, **estrelas douradas** para avaliações e **ícones simples** que ajudam na interação do usuário.
-
----
-
-## 2. Valores do Sistema
-
-Os principais valores do site são a **sofisticação**, que está ligada a utilização de um design elegante que valoriza a arte cinematográfica, a **interação social e de comunidade**, por meio da criação de um espaço para discussões respeitosas entre cinéfilos. Além disso, o site valoriza questões como **credibilidade** e **acessibilidade**, aderindo a uma interface **intuitiva e inclusiva**, bem como a **eficiência**, garantindo uma navegação rápida e eficaz.
-
----
-
-### Comunicação Visual dos Valores
-
-- **Sofisticação:** Cores escuras e dourado, tipografia clássica.  
-- **Comunidade:** Layout interativo com destaques para comentários.  
-- **Credibilidade:** Sistema de estrelas consistentes, informações de filmes bem organizadas e uma hierarquia visual clara para diferentes tipos de conteúdo.
-
+- **Motivação:** paleta vibrante e energética, badges coloridas, micro-animações celebrativas e elementos visuais de gamificação  
+- **Eficiência:** layout organizado com navegação intuitiva, feedback visual imediato (verde para acertos, vermelho para erros) e dashboards claros de progresso  
+- **Acessibilidade:** interface responsiva, tipografia otimizada, ícones explicativos e organização hierárquica que facilita a compreensão em qualquer dispositivo  
+- **Modernidade:** design contemporâneo com bordas arredondadas, gradientes suaves e interações fluidas alinhadas a apps móveis atuais  
+- **Confiabilidade:** uso estratégico do azul institucional, dados estatísticos apresentados de forma clara e design profissional que transmite seriedade educacional  
 
 ### Protótipo da Interface
 
