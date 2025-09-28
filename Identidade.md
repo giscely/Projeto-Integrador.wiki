@@ -48,4 +48,4 @@ Os principais valores da plataforma **XP ENEM** são:
 
 ### Protótipo da Interface
 
-![prototipo_bf](https://github.com/giscely/Projeto-Integrador/blob/main/assets/prototipo_bf.png)
+![prototipo_bf](https://github.com/giscely/Projeto-Integrador/blob/main/assets/prototipo_XPENEM.png)
